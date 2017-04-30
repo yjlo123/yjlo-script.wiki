@@ -56,6 +56,14 @@ var a = 5;
 a++;		// same as a = a + 1;
 print( a );	// output 6
 ```
+**YJLO Script** supports both pre and post increment/decrement.
+```Swift
+var i = 1;
+print(++i); // output 2
+print(i);   // output 2
+print(i++); // output 2
+print(i);   // output 3
+```
 ### Compound Assignment Operators
 - Add and assign `+=`
 - Subtract and assign `-=`
@@ -76,9 +84,6 @@ var a = 5;
 a *= 2;		// same as a = a * 2;
 print( a );	// output 10
 ```
->#### **Caveat** 
->All assignment operations return values, but they are not allowed to be used as any part of expressions. For example, `i++` can only be an assignment statement instead of a part of an expression.
-
 
 ### Conditional (ternary) Operator
 ```
