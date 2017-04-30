@@ -1,28 +1,22 @@
 **YJLO Script** supports OOP by using `function closure` and `function member reference`.
 ```swift
-func Counter() {
+func Counter(name) {
 	/* member fields */
 	var _name = "";
 	var _count = 0;
 
 	/* initialization */
-	_name = "untitled";
+	_name = name;
 
 	/* member functions */
 	func getName() { return _name; }
-	func setName(name) { _name = name; }
 	func getCount() { return _count; }
 	func increase() { _count++; }
-	func decrease() { _count--; }
-	func reset() { _count = 0; }
 
 	return func () {};
 }
 
-var counter = Counter();		// instantiate a new Counter
-print( counter.getName() );		// output "untitled"
-
-counter.setName("My Counter");
+var counter = Counter("My Counter");	// instantiate a new Counter
 print( counter.getName() );		// output "My Counter"
 
 counter.increase();
