@@ -1,3 +1,6 @@
+**Introduction**
+- [Introduction](https://github.com/yjlo123/yjlo-script/wiki/Home)
+
 **Langauge Guide**
 - [Syntax](https://github.com/yjlo123/yjlo-script/wiki/Syntax)
 - [Operators](https://github.com/yjlo123/yjlo-script/wiki/Operators)
