@@ -18,3 +18,82 @@ func apply_and_add1(fun, value){
 var myFun = apply_and_add1;
 print( myFun(double, 3) );	// output 7
 ```
+
+### Returning Values
+A function without a return statement returns `undefined` by default.
+
+### Recursion
+Function recursion is supported in **YJLO Script**.
+```swift
+func fib(n) {
+	if (n < 2) return n;
+	return fib(n - 1) + fib(n - 2);
+}
+
+print( "Fib(9) = " + fib(9) );
+```
+
+### Anonymous function
+While using a function body as an expression, the function can be anonymous.
+```swift
+var sum = func (a, b) { return a+b; };
+print( sum(2, 3) );	// output 5
+```
+In such case, if a function name is given, the name will be ignored.
+
+### Closure
+A closure is a function having access to the parent scope, even after the parent function has closed.
+```swift
+func counter_closure() {
+	var count = 0;
+	return func() {
+		count += 1;
+		print( count );
+	};
+}
+
+var counter = counter_closure();
+counter();	// output 1
+counter();	// output 2
+counter();	// output 3
+```
+
+### Function Member Reference
+**YJLO Script** supports referencing function members from outside of the function with `dot operator (.)`:
+```swift
+func fun() {
+	var name = "sum";
+	func sum(a, b) {
+		return a+b;
+	}
+}
+
+print( fun.name );		// output "sum"
+print( fun.sum(3, 4) );		// output 7
+```
+
+>#### **Caveat** 
+>Every time a function member is referenced, the whole function is evaluated.
+
+Private function memebers, including member fields and member functions, cannot be referenced from outside of the function. Prepending an `underscore (_)` to the member name to makes it private.
+```swift
+func fun(){
+	_value = 10;
+}
+print( fun._value );	// Error
+```
+
+Assigning new values directly to function members is not supported. However, you can assign values to closure function members.
+```swift
+func A(){
+	var a = 2;
+	return func(){};
+}
+
+var myA = A();
+print(myA.a);	// output 2
+
+myA.a = 3;
+print(myA.a);	// output 3
+```
+To learn more advanced topics about function member reference, please read the OOP section.
