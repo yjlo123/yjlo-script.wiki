@@ -1,0 +1,81 @@
+**YJLO Script** supports OOP by using `function closure` and `function member reference`.
+```swift
+func Counter() {
+	/* member fields */
+	var _name = "";
+	var _count = 0;
+
+	/* initialization */
+	_name = "untitled";
+
+	/* member functions */
+	func getName() { return _name; }
+	func setName(name) { _name = name; }
+	func getCount() { return _count; }
+	func increase() { _count++; }
+	func decrease() { _count--; }
+	func reset() { _count = 0; }
+
+	return func () {};
+}
+
+var counter = Counter();		// instantiate a new Counter
+print( counter.getName() );		// output "untitled"
+
+counter.setName("My Counter");
+print( counter.getName() );		// output "My Counter"
+
+counter.increase();
+counter.increase();
+print( counter.getCount() );		// output 2
+```
+### Inheritance
+```swift
+class Shape {
+	var _name = "Shape";
+	func getType() { return "Shape"; }
+	func setName(name) { _name = name; }
+	func getName() { return _name; }
+	func getArea() { return 0; }
+}
+
+class Circle extends Shape {
+	setName("Circle");
+	var _radius = 1;
+	func setRadius(radius) { _radius = radius; }
+	func getArea() { return $round(PI * _radius ** 2, 2); }
+}
+
+var c = Circle();
+c.setRadius(2);
+print( c.getName() + " area: " + c.getArea() );
+
+class Rectangle extends Shape {
+	setName("Rectangle");
+	var _width = 0;
+	var _height = 0;
+	func setWidth(width) { _width = width; }
+	func setHeight(height) { _height = height; }
+	func getArea() { return _width * _height; }
+}
+
+var r = Rectangle();
+r.setWidth(4);
+r.setHeight(10);
+print( r.getName() + " area: " + r.getArea() );
+
+class Square extends Rectangle {
+	setName("Square");
+	func setSide(side) { setWidth(side); setHeight(side); }
+}
+
+var s = Square();
+s.setSide(5);
+print( s.getName() + " area: " + s.getArea() );
+
+/* output:
+	Circle area: 12.57
+	Rectangle area: 40
+	Square area: 25
+*/
+```
