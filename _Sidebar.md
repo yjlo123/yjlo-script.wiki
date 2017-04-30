@@ -1,4 +1,7 @@
 **Langauge Guide**
 - [Syntax](https://github.com/yjlo123/yjlo-script/wiki/Syntax)
-    - [Comments](https://github.com/yjlo123/yjlo-script/wiki/Comments)
-    - [Identifiers](https://github.com/yjlo123/yjlo-script/wiki/Identifiers)
+- [Operators](https://github.com/yjlo123/yjlo-script/wiki/Operators)
+- [Type](https://github.com/yjlo123/yjlo-script/wiki/Type)
+- [Function](https://github.com/yjlo123/yjlo-script/wiki/Function)
+- [Control Flow](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow)
+- [OOP](https://github.com/yjlo123/yjlo-script/wiki/OOP)
