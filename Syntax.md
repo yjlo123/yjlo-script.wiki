@@ -1,0 +1,1 @@
+YJLO Script has a similar syntax as JavaScript with support for higher order functional programming and object-oriented programming. Semicolon separator at the end of each statement is mandatory.
