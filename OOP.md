@@ -23,6 +23,24 @@ counter.increase();
 counter.increase();
 print( counter.getCount() );		// output 2
 ```
+You can use `class` keyword to simplify the above Counter function.
+```Swift
+class Counter {
+	/* member fields */
+	var _name = "";
+	var _count = 0;
+
+	/* constructor */
+	@(name) {
+		_name = name;
+	}
+
+	/* member functions */
+	func getName() { return _name; }
+	func getCount() { return _count; }
+	func increase() { _count++; }
+}
+```
 ### Inheritance
 ```swift
 class Shape {
