@@ -1,4 +1,14 @@
 Executing different pieces of code based on certain conditions.
+
+- [If](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow#if-statement)
+- [Switch](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow#switch-statement)
+- [Loop](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow#loop)
+    - [While](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow#while-loop)
+    - [Do-while](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow#do-while-loop)
+    - [For](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow#for-loop)
+    - [Break](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow#break)
+    - [Continue](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow#continue)
+
 ### If Statement
 Executing a set of statements only if a specified condition is true:
 ```swift
