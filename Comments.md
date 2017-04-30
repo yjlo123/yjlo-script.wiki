@@ -1,1 +1,0 @@
-YJLO Script supports both line comments // and block comments /* ... */, likes other C-like languages.
