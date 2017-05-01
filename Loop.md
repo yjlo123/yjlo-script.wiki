@@ -1,3 +1,9 @@
+- [While](https://github.com/yjlo123/yjlo-script/wiki/Loop#while-loop)
+- [Do-while](https://github.com/yjlo123/yjlo-script/wiki/Loop#do-while-loop)
+- [For](https://github.com/yjlo123/yjlo-script/wiki/Loop#for-loop)
+- [Break](https://github.com/yjlo123/yjlo-script/wiki/Loop#break)
+- [Continue](https://github.com/yjlo123/yjlo-script/wiki/Loop#continue)
+
 ### While Loop
 ```swift
 var i = 0;
