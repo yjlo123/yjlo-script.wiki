@@ -7,6 +7,7 @@
 - [Type](https://github.com/yjlo123/yjlo-script/wiki/Type)
 - [Function](https://github.com/yjlo123/yjlo-script/wiki/Function)
 - [Control Flow](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow)
+- [Loop](https://github.com/yjlo123/yjlo-script/wiki/Loop)
 - [OOP](https://github.com/yjlo123/yjlo-script/wiki/OOP)
 
 **Libraries**
