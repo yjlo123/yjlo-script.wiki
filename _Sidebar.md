@@ -15,15 +15,15 @@
   - ListUtil
   - StringUtil
 - Data Structure
-  - [LinkedList]()
-  - [Stack]()
-  - [Heap]()
-  - [HeapList]()
-  - [HashMap]()
-  - [HashSet]()
+  - LinkedList
+  - Stack
+  - Heap
+  - HeapList
+  - HashMap
+  - HashSet
 - Others
-  - [UnitTest]()
-  - [Tokenizer]()
+  - UnitTest
+  - Tokenizer
 
 **Dev Reference**
-- [Syntax Sugar]()
+- Syntax Sugar
