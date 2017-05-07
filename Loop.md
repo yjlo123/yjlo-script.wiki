@@ -45,20 +45,13 @@ for (i in (3, 8) by 2) {
 
 // output 3, 5, 7
 ```
-The `by [increment value]` part can be omitted, and the default increment is `1` if `[start value]` is less than `[end value]`, otherwise is `-1`.
+The `by [increment value]` part can be omitted, and the default increment is `1`.
 ```swift
 for i in (3, 8) {
 	print( i );
 }
 
 // output 3, 4, 5, 6, 7
-```
-```swift
-for i in (5, 0) {
-	print( i );
-}
-
-// output 5, 4, 3, 2, 1
 ```
 `[start value]` can be omitted, and the default value is 0.
 ```swift
