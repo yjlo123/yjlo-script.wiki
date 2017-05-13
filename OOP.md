@@ -16,7 +16,7 @@ func Counter(name) {
 	return func () {};
 }
 
-var counter = Counter("My Counter");	// instantiate a new Counter
+counter := Counter("My Counter");	// instantiate a new Counter
 print( counter.getName() );		// output "My Counter"
 
 counter.increase();
@@ -58,7 +58,7 @@ class Circle extends Shape {
 	func getArea() { return $round(PI * _radius ** 2, 2); }
 }
 
-var c = Circle();
+c := Circle();
 c.setRadius(2);
 print( c.getName() + " area: " + c.getArea() );
 
@@ -71,7 +71,7 @@ class Rectangle extends Shape {
 	func getArea() { return _width * _height; }
 }
 
-var r = Rectangle();
+r := Rectangle();
 r.setWidth(4);
 r.setHeight(10);
 print( r.getName() + " area: " + r.getArea() );
@@ -81,7 +81,7 @@ class Square extends Rectangle {
 	func setSide(side) { setWidth(side); setHeight(side); }
 }
 
-var s = Square();
+s := Square();
 s.setSide(5);
 print( s.getName() + " area: " + s.getArea() );
 
