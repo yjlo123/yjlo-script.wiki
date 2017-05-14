@@ -29,6 +29,13 @@ do i -= 2;
 while i > 0;
 ```
 
+Similar to `if` statements, the parenthesis `()` around the condition in `while` and `do-while` statements can be omitted.  
+`{}` can be omitted if there is only one statement in the clause.
+
+>#### **Caveat** 
+>Do not omit both `()` and `{}` at the same time in `while` statements.  
+>Omitting `{}` is not recommended.
+
 ### For Loop
 **YJLO Script** provides a convenient `for statement` to loop through a block of code a number of times.  
 The `for statement` format is:
@@ -73,7 +80,7 @@ for i in 3..<8 {
 // OUTPUT: 3, 4, 5, 6, 7
 ```
 
-Values in `[range]`, and `[increment value]` can be any valid expression that is evaluated to a number.
+Values in `[range]` and `[increment value]` can be any valid expression that is evaluated to a number.
 ```swift
 var a = 3;
 for i in a..<a**2 by a-1 {
@@ -82,9 +89,8 @@ for i in a..<a**2 by a-1 {
 
 // OUTPUT: 3, 5, 7
 ```
-
-Similar to `if` statements, the `()` around the condition in `while`, `do-while` statements, or the `()` around the `[varialbe][range][increment]` in `for` statements can be omitted.  
-`{}` can be omitted if there is only one statement in the clause.  
+ 
+`{}` can be omitted if there is only one statement in the clause. But the `[varialbe] in [range] by [increment]` part has to be enclosed by a pair of parenthesis `()`.
 
 ```swift
 for (i in 9...4 by -2)
@@ -93,20 +99,15 @@ for (i in 9...4 by -2)
 // OUTPUT: 9, 7, 5
 ```
 
->#### **Caveat** 
->Do not omit both `()` and `{}` at the same time in `while` or `for` statements.  
->Omitting `{}` is not recommended.
-
 ### Break
 The break statement "jumps out" of a loop.
 ```swift
-var a = 0;
+a := 0;
 while true {
-	a++;
-	if (a > 5) {
-		break;
-	}
-	print( a );
+    if ++a > 5 {
+        break;
+    }
+    print( a );
 }
 
 // OUTPUT: 1, 2, 3, 4, 5
@@ -115,9 +116,8 @@ while true {
 ### Continue
 The continue statement "jumps over" one iteration in the loop.
 ```swift
-for a in (10) {
-	a++;
-	if a%2 == 0 {
+for a in 0..<10 {
+	if ++a % 2 == 0 {
 		continue;
 	}
 	print( a );
