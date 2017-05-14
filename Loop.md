@@ -33,38 +33,30 @@ while i > 0;
 **YJLO Script** provides a convenient `for statement` to loop through a block of code a number of times.  
 The `for statement` format is:
 ```swift
-for ([variable name] in ([start value], [end value]) by [increment value]) { 
+for [variable name] in [range] by [increment value] { 
 	/* Clause */ 
 }
 ```
 For example:
 ```swift
-for (i in (3, 8) by 2) {
+for i in 3...8 by 2 {
 	print( i );
 }
 
 // output 3, 5, 7
 ```
-The `by [increment value]` part can be omitted, and the default increment is `1`.
+The `by [increment value]` part can be omitted, and the default increment value is `1`.
 ```swift
-for i in (3, 8) {
+for i in 3...8 {
 	print( i );
 }
 
-// output 3, 4, 5, 6, 7
+// output 3, 4, 5, 6, 7, 8
 ```
-`[start value]` can be omitted, and the default value is 0.
-```swift
-for i in (5) {
-	print( i );
-}
-
-// output 0, 1, 2, 3, 4
-```
-`[start value]`, `[end value]`, and `[increment value]` can be any valid expression that is evaluated to a number.
+Values in `[range]`, and `[increment value]` can be any valid expression that is evaluated to a number.
 ```swift
 var a = 3;
-for i in (a, a**2) by a-1 {
+for i in a...a**2 by a-1 {
 	print( i );
 }
 
@@ -75,7 +67,7 @@ Similar to `if` statements, the `()` around the condition in `while`, `do-while`
 `{}` can be omitted if there is only one statement in the clause.  
 
 ```swift
-for (i in (9, 4) by -2)
+for (i in 9...4 by -2)
 	print( i );
 
 // output 9, 7, 5
