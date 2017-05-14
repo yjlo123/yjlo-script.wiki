@@ -43,24 +43,44 @@ for i in 3...8 by 2 {
 	print( i );
 }
 
-// output 3, 5, 7
+// OUTPUT: 3, 5, 7
 ```
+
+`[increment value]` can be negative, and `[range]` should be a decreasing range in such case. For example,
+```swift
+for i in 5...3 by -1 {
+	print( i );
+}
+
+// OUTPUT: 5, 4, 3
+```
+
 The `by [increment value]` part can be omitted, and the default increment value is `1`.
 ```swift
 for i in 3...8 {
 	print( i );
 }
 
-// output 3, 4, 5, 6, 7, 8
+// OUTPUT: 3, 4, 5, 6, 7, 8
 ```
-Values in `[range]`, and `[increment value]` can be any valid expression that is evaluated to a number.
+
+`[range]` can be half opened. Use `..<` for half-open increasing range, and `..>` for half-open decreasing range. For example,
 ```swift
-var a = 3;
-for i in a...a**2 by a-1 {
+for i in 3..<8 {
 	print( i );
 }
 
-// output 3, 5, 7
+// OUTPUT: 3, 4, 5, 6, 7
+```
+
+Values in `[range]`, and `[increment value]` can be any valid expression that is evaluated to a number.
+```swift
+var a = 3;
+for i in a..<a**2 by a-1 {
+	print( i );
+}
+
+// OUTPUT: 3, 5, 7
 ```
 
 Similar to `if` statements, the `()` around the condition in `while`, `do-while` statements, or the `()` around the `[varialbe][range][increment]` in `for` statements can be omitted.  
@@ -70,7 +90,7 @@ Similar to `if` statements, the `()` around the condition in `while`, `do-while`
 for (i in 9...4 by -2)
 	print( i );
 
-// output 9, 7, 5
+// OUTPUT: 9, 7, 5
 ```
 
 >#### **Caveat** 
@@ -89,7 +109,7 @@ while true {
 	print( a );
 }
 
-// output 1, 2, 3, 4, 5
+// OUTPUT: 1, 2, 3, 4, 5
 ```
 
 ### Continue
@@ -103,5 +123,5 @@ for a in (10) {
 	print( a );
 }
 
-// output 1, 3, 5, 7, 9
+// OUTPUT: 1, 3, 5, 7, 9
 ```
