@@ -1,4 +1,4 @@
-**YJLO Script** has similar syntax as JavaScript with support for higher order functional programming and object-oriented programming. Semicolon separator at the end of each statement is mandatory.
+**YJLO Script** has similar syntax as JavaScript or Swift with support for higher order functional programming and object-oriented programming. Semicolon separator at the end of each statement is mandatory.
 
 ### Comments
 **YJLO Script** supports both line comments `//` and block comments `/* ... */`, likes other C-like languages.
@@ -18,12 +18,24 @@ Declare a variable with an initial value:
 var myVar = "Hello";
 ```
 
-Declare multiple variables in one line:
+To declare a variable with a specified initial value, you can use the short variable declaration operator `:=`.
 ```swift
-var a = 0, b = "abc", c;
+myVar := "Hello";
 ```
 
 All variable's default value is `null` if the initial value is not given.
+
+Declare multiple variables in one line:
+```swift
+var a = 0, b = "abc", c;
+/*
+EQUIVALENT TO:
+a := 0;
+b := "abc";
+c := null;
+*/
+```
+
 
 ### Scope
 Unlike JavaScript (ES5 and older versions), **YJLO Script** is block-scoped. Every pair of braces `{}` defines a new scope. Local variables declared in a scope are visible to its own scope as well as all sub-scopes, but invisible to its parent-scopes.
