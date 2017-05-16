@@ -4,7 +4,7 @@ func foo() {
 	var a = 5;
 	return a + 2 * 3;
 }
-print( foo() );	// output 11
+print( foo() );	// OUTPUT: 11
 ```
 ```swift
 func double(a) {
@@ -16,11 +16,23 @@ func apply_and_add1(fun, value){
 }
 
 var myFun = apply_and_add1;
-print( myFun(double, 3) );	// output 7
+print( myFun(double, 3) );	// OUTPUT: 7
 ```
 
-### Returning Values
-A function without a return statement returns `undefined` by default.
+### Arguments
+While applying a function, fewer arguments can be accepted, but the opposite does not.
+```swift
+func fun(a, b) {
+	print(a);
+	print(b);
+}
+fun(2);
+
+/* OUTPUT:
+a
+null
+*/
+```
 
 ### Recursion
 Function recursion is supported in **YJLO Script**.
@@ -37,7 +49,7 @@ print( "Fib(9) = " + fib(9) );
 While using a function body as an expression, the function can be anonymous.
 ```swift
 var sum = func (a, b) { return a+b; };
-print( sum(2, 3) );	// output 5
+print( sum(2, 3) );	// OUTPUT: 5
 ```
 In such case, if a function name is given, the name will be ignored.
 
@@ -53,9 +65,9 @@ func counter_closure() {
 }
 
 var counter = counter_closure();
-counter();	// output 1
-counter();	// output 2
-counter();	// output 3
+counter();	// OUTPUT: 1
+counter();	// OUTPUT: 2
+counter();	// OUTPUT: 3
 ```
 
 ### Function Member Reference
@@ -68,8 +80,8 @@ func fun() {
 	}
 }
 
-print( fun.name );		// output "sum"
-print( fun.sum(3, 4) );		// output 7
+print( fun.name );		// OUTPUT: "sum"
+print( fun.sum(3, 4) );		// OUTPUT: 7
 ```
 
 >#### **Caveat** 
@@ -91,9 +103,9 @@ func A(){
 }
 
 var myA = A();
-print(myA.a);	// output 2
+print(myA.a);	// OUTPUT: 2
 
 myA.a = 3;
-print(myA.a);	// output 3
+print(myA.a);	// OUTPUT: 3
 ```
 To learn more advanced topics about function member reference, please read the OOP section.
