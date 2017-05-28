@@ -35,7 +35,21 @@ b := "abc";
 c := null;
 */
 ```
+Assigning one value to multiple variables is allowed.
+```swift
+var a, b, c;
+a = b = c = 4;
+```
+However, assigning one value to multiple variables in `var` statement is not allowed, since the variables are not declared before assignment.
+```swift
+var a = b = 4; // ERROR
+```
 
+Instead, use `:=` to declare multiple variables and initialize them with the same value.
+```swift
+a := b := 4;
+print(a, b); // OUTPUT 4 4
+```
 
 ### Scope
 Unlike JavaScript (ES5 and older versions), **YJLO Script** is block-scoped. Every pair of braces `{}` defines a new scope. Local variables declared in a scope are visible to its own scope as well as all sub-scopes, but invisible to its parent-scopes.
