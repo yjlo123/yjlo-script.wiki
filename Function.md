@@ -18,6 +18,7 @@ func apply_and_add1(fun, value){
 var myFun = apply_and_add1;
 print( myFun(double, 3) );	// OUTPUT: 7
 ```
+Function returns `null` by default if there is no value returned.
 
 ### Arguments
 While applying a function, fewer arguments can be accepted, but the opposite does not.
