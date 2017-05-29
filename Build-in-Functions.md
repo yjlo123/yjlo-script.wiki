@@ -9,19 +9,23 @@ $tail(list) | | |
 $pair(e1, e2) | | | 
 
 # IO
-### put(string)
-
-### print(string)
-
-### input(string)
+Function | Description | Input | Output
+--- | --- | --- | ---
+put(string) | | | 
+print(string) | | | 
+input(string) | | | 
 
 # Math
-### $floor(number)
-### $ceil(number)
-### $trunc(number)
-### $sqrt(number)
-### $round(number)
+Function | Description | Input | Output
+--- | --- | --- | ---
+$floor(number) | | | 
+$ceil(number) | | | 
+$trunc(number) | | | 
+$sqrt(number) | | | 
+$round(number) | | | 
 
 # String
-### $string_to_char_list(string)
-### $char_code(character)
+Function | Description | Input | Output
+--- | --- | --- | ---
+$string_to_char_list(string) | | | 
+$char_code(character) | | | 
