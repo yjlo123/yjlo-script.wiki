@@ -1,15 +1,12 @@
 # List
-### $list([elements])
-
-### $is_list(value)
-
-### $is_empty(list)
-
-### $head(list)
-
-### $tail(list)
-
-### $pair(e1, e2)
+Function | Description | Input | Output
+--- | --- | --- | ---
+$list([elements]) | | | 
+$is_list(value) | | | 
+$is_empty(list) | | | 
+$head(list) | | | 
+$tail(list) | | | 
+$pair(e1, e2) | | | 
 
 # IO
 ### put(string)
