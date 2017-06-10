@@ -6,23 +6,16 @@ Executing different pieces of code based on certain conditions.
 ### If Statement
 Executing a set of statements only if a specified condition is true:
 ```swift
-if (value > 0) {
+if value > 0 {
 	// do something
 }
 ```
 The if statement can provide an alternative set of statements, known as an else clause, for situations when the if condition is false. These statements are indicated by the else keyword:
 ```swift
-if (value > 0) {
+if value > 0 {
 	// do something
 } else {
 	// do something else
-}
-```
-
-The brackets `()` around the condition expression after `if` can be omitted:
-```swift
-if value > 0 {
-	// do something
 }
 ```
 
@@ -38,18 +31,6 @@ if value > 10 {
 	// do something else
 }
 ```
-
-If there is only one statement in the `if`, `else if` or `else` clause, the braces `{}` can be omitted:
-```swift
-if (value > 0)
-	// single statement
-else
-	// another single statement
-```
-
->#### **Caveat** 
->Do not omit both `()` and `{}` at the same time.  
->Omitting `{}` is not recommended.
 
 ### Switch Statement
 The `switch` statement evaluates an expression, matching the expression's value to a case clause, and executes statements associated with that case.
@@ -74,7 +55,7 @@ var month = 2;
 var year = 2020;
 var numDays = 0;
 
-switch (month) {
+switch month {
 	case 1, 3, 5, 7, 8, 10, 12:
 		numDays = 31;
 	case 4, 6, 9, 11:
