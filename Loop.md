@@ -11,10 +11,6 @@ while i < 10 {
 	i++;
 }
 ```
-```swift
-var i = 0;
-while (i < 10) i++;
-```
 
 ### Do-while Loop
 ```swift
@@ -23,18 +19,6 @@ do {
 	i -= 2;
 } while (i > 0);
 ```
-```swift
-var i = 10;
-do i -= 2;
-while i > 0;
-```
-
-Similar to `if` statements, the parenthesis `()` around the condition in `while` and `do-while` statements can be omitted.  
-`{}` can be omitted if there is only one statement in the clause.
-
->#### **Caveat** 
->Do not omit both `()` and `{}` at the same time in `while` statements.  
->Omitting `{}` is not recommended.
 
 ### For Loop
 **YJLO Script** provides a convenient `for statement` to loop through a block of code a number of times.  
@@ -88,15 +72,6 @@ for i in a..<a**2 by a-1 {
 }
 
 // OUTPUT: 3, 5, 7
-```
- 
-`{}` can be omitted if there is only one statement in the clause. But the `[varialbe] in [range] by [increment]` part has to be enclosed by a pair of parenthesis `()`.
-
-```swift
-for (i in 9...4 by -2)
-	print( i );
-
-// OUTPUT: 9, 7, 5
 ```
 
 ### Break
