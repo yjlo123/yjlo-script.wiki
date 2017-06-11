@@ -1,9 +1,9 @@
 # List
 Function | Description | Input | Output
 --- | --- | --- | ---
-$list([elements]) | | | 
-$is_list(value) | | | 
-$is_empty(list) | | | 
+$list([elements]) | Create a list | List elements, an empty list is created if no arguments given | list
+$is_list(value) | Check if a value is a list | Any data type | true/false
+$is_empty(list) | Check if a list is empty | list | true/false
 $head(list) | | | 
 $tail(list) | | | 
 $pair(e1, e2) | | | 
