@@ -18,9 +18,6 @@ input(string) | | |
 # Math
 Function | Description | Input | Output
 --- | --- | --- | ---
-$floor(number) | | | 
-$ceil(number) | | | 
-$trunc(number) | | | 
 $sqrt(number) | | | 
 $round(number) | | | 
 
