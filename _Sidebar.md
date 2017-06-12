@@ -15,6 +15,7 @@
 - Utility
   - ListUtil
   - StringUtil
+  - Math
 - Data Structure
   - LinkedList
   - Stack
