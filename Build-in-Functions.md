@@ -2,11 +2,11 @@
 Function | Description | Input | Output
 --- | --- | --- | ---
 $list([elements]) | Create a list | List elements (optional) | list, an empty list is created if no argument is given
-$is_list(value) | Check if a value is a list | Any data type | true/false
+$is_list(value) | Check if a value is a list | A value of any type | true/false
 $is_empty(list) | Check if a list is empty | list | true/false
-$head(list) | | | 
-$tail(list) | | | 
-$pair(e1, e2) | | | 
+$head(list) | Return the first element of the list | list | the first element of the given list
+$tail(list) | Return the list without the first element | list | the given list without the first element
+$pair(e1, e2) | Create a pair | 2 values of any type | A pair
 
 # IO
 Function | Description | Input | Output
