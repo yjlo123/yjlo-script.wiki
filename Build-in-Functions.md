@@ -1,7 +1,7 @@
 # List
 Function | Description | Input | Output
 --- | --- | --- | ---
-**$list**([elements]) | Create a list | List elements (optional) | list, an empty list is created if no argument is given
+**$list**(e1, e2, ...) | Create a list | Values of any type (optional) | list, an empty list is created if no argument is given
 **$is_list**(value) | Check if a value is a list | A value of any type | true/false
 **$is_empty**(list) | Check if a list is empty | list | true/false
 **$head**(list) | Return the first element of the list | list | the first element of the given list
