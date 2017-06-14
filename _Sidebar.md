@@ -15,7 +15,7 @@
 - Utility
   - ListUtil
   - StringUtil
-  - Math
+  - [Math](https://github.com/yjlo123/yjlo-script/wiki/Math)
 - Data Structure
   - LinkedList
   - Stack
