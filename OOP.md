@@ -43,6 +43,8 @@ class Counter {
 ```
 ### Inheritance
 ```swift
+import Math;
+
 class Shape {
 	var _name = "Shape";
 	func getType() { return "Shape"; }
@@ -55,7 +57,7 @@ class Circle extends Shape {
 	setName("Circle");
 	var _radius = 1;
 	func setRadius(radius) { _radius = radius; }
-	func getArea() { return $round(PI * _radius ** 2, 2); }
+	func getArea() { return Math.round(PI * _radius ** 2, 2); }
 }
 
 c := Circle();
