@@ -15,12 +15,6 @@ Function | Description | Input | Output
 **print**(string) | | | 
 **input**(string) | | | 
 
-# Math
-Function | Description | Input | Output
---- | --- | --- | ---
-**$sqrt**(number) | | | 
-**$round**(number) | | | 
-
 # String
 Function | Description | Input | Output
 --- | --- | --- | ---
