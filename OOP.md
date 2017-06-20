@@ -57,7 +57,7 @@ class Circle extends Shape {
 	setName("Circle");
 	var _radius = 1;
 	func setRadius(radius) { _radius = radius; }
-	func getArea() { return Math.round(PI * _radius ** 2, 2); }
+	func getArea() { return Math.round(Math.PI * _radius ** 2, 2); }
 }
 
 c := Circle();
