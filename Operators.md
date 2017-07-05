@@ -46,7 +46,7 @@ var c = a + 2;		// c <- (10 + 2)
 | ^		| XOR 	| 5 ^ 3		| 101 ^ 11		| 6		| 110			|
 | <<	| Zero fill left shift	| 5 << 1	| 101 << 1			| 10	| 1010			|
 | >>	| Signed right shift	| -5 >> 1	| [60 1s]1011 >> 1	| -3	| [60 1s]1101	|
-| <<< 	| Zero fill right shift	| 5 >>> 1	| 101 >>> 1			| 2		| 10			|
+| >>> 	| Zero fill right shift	| 5 >>> 1	| 101 >>> 1			| 2		| 10			|
 
 ### Increment and Decrement Operators
 - Increment `++`
