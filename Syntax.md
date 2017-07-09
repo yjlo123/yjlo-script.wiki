@@ -1,4 +1,5 @@
-**YJLO Script** has similar syntax as JavaScript or Swift with support for higher order functional programming and object-oriented programming. Semicolon separator at the end of each statement is mandatory.
+**YJLO Script** has similar syntax as JavaScript or Swift with support for higher order functional programming and object-oriented programming.  
+Semicolon separator at the end of each statement is optional (since ver 0.3.0).
 
 ### Comments
 **YJLO Script** supports both line comments `//` and block comments `/* ... */`, likes other C-like languages.
