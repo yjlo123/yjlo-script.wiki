@@ -73,7 +73,7 @@ for i in a..<a**2 by a-1 {
 
 // OUTPUT: 3, 5, 7
 ```
-In addition, looping through a list as simple as:
+In addition, looping through a list is as simple as:
 ```swift
 var list = [5,4,3,2,1];
 for e in list {
