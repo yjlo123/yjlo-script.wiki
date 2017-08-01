@@ -2,90 +2,93 @@
 ```swift
 func Counter(name) {
 	/* member fields */
-	var _name = "";
-	var _count = 0;
+	var _name = ""
+	var _count = 0
 
 	/* initialization */
-	_name = name;
+	_name = name
 
 	/* member functions */
-	func getName() { return _name; }
-	func getCount() { return _count; }
-	func increase() { _count++; }
+	func getName() { return _name }
+	func getCount() { return _count }
+	func increase() { _count++ }
 
-	return func () {};
+	return func () {}
 }
 
-counter := Counter("My Counter");	// instantiate a new Counter
-print( counter.getName() );		// output "My Counter"
+counter := Counter("My Counter")	// instantiate a new Counter
+print( counter.getName() )		// output "My Counter"
 
-counter.increase();
-counter.increase();
-print( counter.getCount() );		// output 2
+counter.increase()
+counter.increase()
+print( counter.getCount() )		// output 2
 ```
 You can use `class` keyword to simplify the above Counter function.
 ```Swift
 class Counter {
 	/* member fields */
-	var _name = "";
-	var _count = 0;
+	_name := ""
+	_count := 0
 
 	/* constructor */
 	@(name) {
-		_name = name;
+		_name = name
 	}
 
 	/* member functions */
-	func getName() { return _name; }
-	func getCount() { return _count; }
-	func increase() { _count++; }
+	func getName() { return _name }
+	func getCount() { return _count }
+	func increase() { _count++ }
 }
 ```
 ### Inheritance
 ```swift
-import Math;
+import Math
 
 class Shape {
-	var _name = "Shape";
-	func getType() { return "Shape"; }
-	func setName(name) { _name = name; }
-	func getName() { return _name; }
-	func getArea() { return 0; }
+	var _name = "Shape"
+	func getType() { return "Shape" }
+	func setName(name) { _name = name }
+	func getName() { return _name }
+	func getArea() { return 0 }
 }
 
 class Circle extends Shape {
-	setName("Circle");
-	var _radius = 1;
-	func setRadius(radius) { _radius = radius; }
-	func getArea() { return Math.round(Math.PI * _radius ** 2, 2); }
+	setName("Circle")
+	var _radius = 1
+	func setRadius(radius) { _radius = radius }
+	func getArea() { return Math.round(Math.PI * _radius ** 2, 2) }
 }
 
-c := Circle();
-c.setRadius(2);
-print( c.getName() + " area: " + c.getArea() );
+c := Circle()
+c.setRadius(2)
+print( c.getName() + " area: " + c.getArea() )
 
 class Rectangle extends Shape {
-	setName("Rectangle");
-	var _width = 0;
-	var _height = 0;
-	func setWidth(width) { _width = width; }
-	func setHeight(height) { _height = height; }
-	func getArea() { return _width * _height; }
+	setName("Rectangle")
+	var _width = 0
+	var _height = 0
+	func setWidth(width) { _width = width }
+	func setHeight(height) { _height = height }
+	func getArea() { return _width * _height }
 }
 
-r := Rectangle();
-r.setWidth(4);
-r.setHeight(10);
-print( r.getName() + " area: " + r.getArea() );
+r := Rectangle()
+r.setWidth(4)
+r.setHeight(10)
+print( r.getName() + " area: " + r.getArea() )
 
 class Square extends Rectangle {
-	setName("Square");
-	func setSide(side) { setWidth(side); setHeight(side); }
+	setName("Square")
+	func setSide(side) {
+		setWidth(side)
+		setHeight(side)
+	}
 }
 
-s := Square();
-s.setSide(5);
-print( s.getName() + " area: " + s.getArea() );
+s := Square()
+s.setSide(5)
+print( s.getName() + " area: " + s.getArea() )
 
 /* output:
 	Circle area: 12.57
