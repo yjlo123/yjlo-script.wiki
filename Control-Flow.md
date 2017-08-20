@@ -36,7 +36,7 @@ if value > 10 {
 The `switch` statement evaluates an expression, matching the expression's value to a case clause, and executes statements associated with that case.
 
 ```swift
-var char = "z"
+char := "z"
 switch char {
 	case "a":
 		print("The first letter of the alphabet")
