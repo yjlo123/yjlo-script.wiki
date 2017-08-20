@@ -36,14 +36,14 @@ if value > 10 {
 The `switch` statement evaluates an expression, matching the expression's value to a case clause, and executes statements associated with that case.
 
 ```swift
-var char = "z";
+var char = "z"
 switch char {
 	case "a":
-		print("The first letter of the alphabet");
+		print("The first letter of the alphabet")
 	case "z":
-		print("The last letter of the alphabet");
+		print("The last letter of the alphabet")
 	default:
-		print("Some other character");
+		print("Some other character")
 }
 // output "The last letter of the alphabet"
 ```
@@ -51,37 +51,37 @@ Similar to Swift programming language, `switch` statements in **YJLO Script** do
 
 To make a `switch` with a single case that matches multiple values, combine these values into a compound case, separating the values with commas.
 ```swift
-var month = 2;
-var year = 2020;
-var numDays = 0;
+month := 2
+year := 2020
+numDays := 0
 
 switch month {
 	case 1, 3, 5, 7, 8, 10, 12:
-		numDays = 31;
+		numDays = 31
 	case 4, 6, 9, 11:
-		numDays = 30;
+		numDays = 30
 	case 2:
 		if (((year % 4 == 0) && 
 			 !(year % 100 == 0))
 			|| (year % 400 == 0))
-			numDays = 29;
+			numDays = 29
 		else
-			numDays = 28;
+			numDays = 28
 	default:
-		print("Invalid month.");
+		print("Invalid month.")
 }
-print("Number of Days = " + numDays);
+print("Number of Days = " + numDays)
 ```
 If you need C-style fallthrough behavior, you can add a `fallthrough` statement at the end of the case clause.
 ```swift
-var integerToDescribe = 5;
-var description = "The number " + integerToDescribe + " is";
+integerToDescribe := 5
+description := "The number " + integerToDescribe + " is"
 switch integerToDescribe {
 	case 2, 3, 5, 7, 11, 13, 17, 19:
-		description += " a prime number, and also";
-		fallthrough;
+		description += " a prime number, and also"
+		fallthrough
 	default:
-		description += " an integer.";
+		description += " an integer."
 }
 print(description)
 // output "The number 5 is a prime number, and also an integer."
