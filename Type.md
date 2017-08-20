@@ -45,13 +45,24 @@ Function call | Output
 `[1, 2].tail` | [2]  
 `[1].tail` | []  
 
+#### .len
+Function call | Output 
+--- | --- 
+`[1, 2, 3].len` | 3  
+`[].len` | 0  
+
 ## Array (Beta)
 ### Create an array
 `Array(3)`  
 `Array([2,3,4])`  
 ### Indexing
 ```go
-a := Array([3,5,8])
-a[0] // => 3
+a := Array([3,8,5,-2])
+a[0]	// => 3
+a[2]	// => 5
+```
+### Length
+```
+a.len
 ```
 [TODO]
