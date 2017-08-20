@@ -49,7 +49,7 @@ print( "Fib(9) = " + fib(9) )
 ### Anonymous function
 While using a function body as an expression, the function can be anonymous.
 ```swift
-sum := func (a, b) { return a+b; }
+sum := func (a, b) { return a+b }
 print( sum(2, 3) )	// OUTPUT: 5
 ```
 In such case, if a function name is given, the name will be ignored.
@@ -62,7 +62,7 @@ func counter_closure() {
 	return func() {
 		count += 1
 		print( count )
-	};
+	}
 }
 
 counter := counter_closure()
