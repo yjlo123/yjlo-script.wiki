@@ -2,11 +2,8 @@
 ```swift
 func Counter(name) {
 	/* member fields */
-	var _name = ""
-	var _count = 0
-
-	/* initialization */
-	_name = name
+	_name := name
+	_count := 0
 
 	/* member functions */
 	func getName() { return _name }
