@@ -26,22 +26,21 @@ Function call | Output
 `$is_list( 4 )` | false  
 `$is_list( null )` | false  
 
-#### $is_empty
+#### .isEmpty
 Function call | Output 
 --- | --- 
-`$is_empty( [] )` | true  
-`$is_empty( [1, 2] )` | false  
-`$is_empty( [1] )` | false  
+`[].isEmpty` | true  
+`[1, 2].isEmpty` | false  
 
-#### $head
+#### .head
 Function call | Output 
 --- | --- 
-`$head( [1, 2, 3] )` | 1  
-`$head( [3] )` | 3  
+`[1, 2, 3].head` | 1  
+`[3].head` | 3  
 
-#### $tail
+#### .tail
 Function call | Output 
 --- | --- 
-`$tail( [1, 2, 3] )` | [2,3]  
-`$tail( [1, 2] )` | [2]  
-`$tail( [1] )` | []  
+`[1, 2, 3].tail` | [2,3]  
+`[1, 2].tail` | [2]  
+`[1].tail` | []  
