@@ -7,21 +7,21 @@
 - Remainder `%`
 - Power `**`
 ```swift
-var a = 1 + 2;		// a equals 3; 
-var b = 10 - 2;		// b equals 8;
-var c = 5 * 2;		// c equals 10;
-var d = 9 / 5;		// d equals 1;
-var e = 9 /. 5;		// e equals 1.8;
-var f = 9 % 5;		// f equals 4;
-var g = 2 ** 3;		// g equals 8;
+a := 1 + 2		// a equals 3; 
+b := 10 - 2		// b equals 8;
+c := 5 * 2		// c equals 10;
+d := 9 / 5		// d equals 1;
+e := 9 /. 5		// e equals 1.8;
+f := 9 % 5		// f equals 4;
+g := 2 ** 3		// g equals 8;
 ```
 
 ### Assignment Operator
 variable_name = expression;
 ```swift
-var a = 10;		// a <- 10
-var b = a;		// b <- 10
-var c = a + 2;		// c <- (10 + 2)
+a := 10		// a <- 10
+b := a		// b <- 10
+c := a + 2	// c <- (10 + 2)
 ```
 
 ### Comparison Operators
@@ -52,17 +52,17 @@ var c = a + 2;		// c <- (10 + 2)
 - Increment `++`
 - Decrement `--`
 ```swift
-var a = 5;
-a++;		// same as a = a + 1;
-print( a );	// output 6
+a := 5
+a++		// same as a = a + 1;
+print( a )	// output 6
 ```
 **YJLO Script** supports both pre and post increment/decrement.
 ```Swift
-var i = 1;
-print(++i); // output 2
-print(i);   // output 2
-print(i++); // output 2
-print(i);   // output 3
+i := 1
+print(++i) // output 2
+print(i)   // output 2
+print(i++) // output 2
+print(i)   // output 3
 ```
 ### Compound Assignment Operators
 - Add and assign `+=`
@@ -80,9 +80,9 @@ print(i);   // output 3
 - Zero fill right shift and assign `>>>=`
 
 ```swift
-var a = 5;
-a *= 2;		// same as a = a * 2;
-print( a );	// output 10
+a := 5
+a *= 2		// same as a = a * 2;
+print( a )	// output 10
 ```
 
 ### Conditional (ternary) Operator
@@ -92,9 +92,9 @@ condition ? expr1 : expr2
 If `condition` is true, the operator returns the value of `expr1`; otherwise, it returns the value of `expr2`.
 
 ```swift
-var a = 2;
-var b = a*2 > 5 ? a : 5;	// a*2 > 5 is false => b = 5
-print(b < 10 ? "A" : "B");	// b < 10 is true => print "A"
+a := 2
+b := a*2 > 5 ? a : 5		// a*2 > 5 is false => b = 5
+print(b < 10 ? "A" : "B")	// b < 10 is true => print "A"
 
 // output A
 ```
