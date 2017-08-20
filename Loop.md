@@ -6,7 +6,7 @@
 
 ### While Loop
 ```swift
-var i = 0;
+i := 0;
 while i < 10 {
 	i++
 }
@@ -14,7 +14,7 @@ while i < 10 {
 
 ### Do-while Loop
 ```swift
-var i = 10
+i := 10
 do {
 	i -= 2
 } while (i > 0)
@@ -83,7 +83,7 @@ OUTPUT:
 
 Values in `[range]` and `[increment value]` can be any valid expression that is evaluated to a number.
 ```swift
-var a = 3;
+a := 3;
 for i in a..<a**2 by a-1 {
 	print( i )
 }
