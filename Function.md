@@ -39,7 +39,7 @@ null
 Function recursion is supported in **YJLO Script**.
 ```swift
 func fib(n) {
-	if (n < 2) return n
+	if n < 2 { return n }
 	return fib(n - 1) + fib(n - 2)
 }
 
