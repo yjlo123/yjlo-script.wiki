@@ -1,4 +1,4 @@
-# List
+# List (Deprecated)
 Function | Description | Input | Output
 --- | --- | --- | ---
 **$list**(e1, e2, ...) | Create a list | Values of any type (optional) | list, an empty list is created if no argument is given
