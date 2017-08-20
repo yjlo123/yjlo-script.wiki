@@ -7,15 +7,15 @@
 ## Boolean
 [TODO]
 
+## Pair
+[TODO]
+
 ## List
 List is one of the primitive data types in **YJLO Script**.
 
 ### Create a list
-Method 1:
-$list(1, 2, 3)
-  
-Method 2:
-[1, 2, 3]
+Empty list: `[]`  
+List with initial elements: `[1, 2, 3]`  
   
 ### Funtions
 #### $is_list
@@ -44,3 +44,14 @@ Function call | Output
 `[1, 2, 3].tail` | [2,3]  
 `[1, 2].tail` | [2]  
 `[1].tail` | []  
+
+## Array (Beta)
+### Create an array
+`Array(3)`  
+`Array([2,3,4])`  
+### Indexing
+```go
+a := Array([3,5,8])
+a[0] // => 3
+```
+[TODO]
