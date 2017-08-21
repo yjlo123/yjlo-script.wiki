@@ -93,3 +93,18 @@ print( s.getName() + " area: " + s.getArea() )
 	Square area: 25
 */
 ```
+### this
+```swift
+class C {
+	var name
+	
+	func setName(name) {
+		this.name = name
+	}
+}
+
+
+myC := C();
+myC.setName("abc")
+print( myC.name )   // => abc
+```
