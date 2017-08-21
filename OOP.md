@@ -100,11 +100,10 @@ class C {
 	
 	func setName(name) {
 		this.name = name
+		return this
 	}
 }
 
-
 myC := C();
-myC.setName("abc")
-print( myC.name )   // => abc
+print( myC.setName("abc").name )	// => abc
 ```
