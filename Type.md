@@ -8,7 +8,15 @@
 [TODO]
 
 ## Pair
-[TODO]
+### Create
+```swift
+p := (2,5)
+```
+### Get values
+```swift
+p.head // => 2
+p.tail // => 5
+```
 
 ## List
 List is one of the primitive data types in **YJLO Script**.
@@ -52,7 +60,7 @@ Function call | Output
 `[].len` | 0  
 
 ## Array (Beta)
-### Create an array
+### Create
 `Array(3)`  
 `Array([2,3,4])`  
 ### Indexing
