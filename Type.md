@@ -14,8 +14,8 @@ p := (2,5)
 ```
 ### Get values
 ```swift
-p.head // => 2
-p.tail // => 5
+p.head	// => 2
+p.tail	// => 5
 ```
 
 ## List
