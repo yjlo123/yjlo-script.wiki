@@ -22,18 +22,20 @@ p.tail	// => 5
 List is one of the primitive data types in **YJLO Script**.
 
 ### Create a list
-Empty list: `[]`  
-List with initial elements: `[1, 2, 3]`  
+Empty list:  
+```swift
+[]
+```
+List with initial elements:
+```swift
+[1, 2, 3]
+```
+Nested list: 
+```swift
+[1, [2, 3], [4]]
+```
   
 ### Funtions
-#### $is_list
-Function call | Output 
---- | --- 
-`$is_list( [] )` | true  
-`$is_list( [1, 2] )` | true  
-`$is_list( 4 )` | false  
-`$is_list( null )` | false  
-
 #### .isEmpty
 Function call | Output 
 --- | --- 
@@ -63,10 +65,10 @@ Function call | Output
 ### Create
 Create an array without initial data  
 ```swift
-//  create an array
+/* create an array */
 Array(3)	// => an array with length of 3
 
-// create a multi-dimensional array
+/* create a multi-dimensional array */
 Array(10,8,2)	// => a 10x8x2 array
 ```  
 Create an array with initial data by giving a list  
