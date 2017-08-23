@@ -61,13 +61,29 @@ Function call | Output
 
 ## Array (Beta)
 ### Create
-`Array(3)`  
-`Array([2,3,4])`  
+Create an array without initial data  
+```swift
+//  create an array
+Array(3)	// => an array with length of 3
+
+// create a multi-dimensional array
+Array(10,8,2)	// => a 10x8x2 array
+```  
+Create an array with initial data by giving a list  
+```swift
+Array([2,3,4])
+
+Array([[1,2,3], [4,5,6], [7,8,9]])	// => a 3x3 array
+```  
+
 ### Indexing
 ```go
 a := Array([3,8,5,-2])
 a[0]	// => 3
 a[2]	// => 5
+
+b := Array(3,4,2)
+b[1][2][0] = 5
 ```
 ### Length
 ```
