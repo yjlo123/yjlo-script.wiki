@@ -7,7 +7,7 @@ List | 'list' | .isList
 Pair | 'pair' | .isPair 
 Array | 'array' | .isArray 
 
-## Pair
+## String
 [TODO]
 
 ## Pair
