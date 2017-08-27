@@ -1,10 +1,13 @@
-## Number
-[TODO]
+Type | $type(x) | Check 
+--- | --- | --- 
+Number | 'number' | .isNumber 
+String | 'string' | .isString 
+Boolean | 'boolean' | .isBoolean 
+List | 'list' | .isList 
+Pair | 'pair' | .isPair 
+Array | 'array' | .isArray 
 
-## String
-[TODO]
-
-## Boolean
+## Pair
 [TODO]
 
 ## Pair
