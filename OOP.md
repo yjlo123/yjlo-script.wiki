@@ -40,6 +40,18 @@ class Counter {
 ```
 ### Inheritance
 ```swift
+class DerivedClassName extends BaseClassName {
+	...
+}
+```
+or
+```swift
+class DerivedClassName (BaseClassName) {
+	...
+}
+```
+Example:
+```swift
 import Math
 
 class Shape {
@@ -50,7 +62,7 @@ class Shape {
 	func getArea() { return 0 }
 }
 
-class Circle extends Shape {
+class Circle (Shape) {
 	setName("Circle")
 	var _radius = 1
 	func setRadius(radius) { _radius = radius }
@@ -61,7 +73,7 @@ c := Circle()
 c.setRadius(2)
 print( c.getName() + " area: " + c.getArea() )
 
-class Rectangle extends Shape {
+class Rectangle (Shape) {
 	setName("Rectangle")
 	var _width = 0
 	var _height = 0
@@ -75,7 +87,7 @@ r.setWidth(4)
 r.setHeight(10)
 print( r.getName() + " area: " + r.getArea() )
 
-class Square extends Rectangle {
+class Square (Rectangle) {
 	setName("Square")
 	func setSide(side) {
 		setWidth(side)
