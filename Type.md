@@ -8,7 +8,17 @@ Pair | 'pair' | .isPair
 Array | 'array' | .isArray 
 
 ## String
-[TODO]
+Strings are values enclosed by single quotes or double quotes.
+```golang
+str1 := 'This is a string'
+str2 := "This is also a string"
+```
+To declare multi-line string, use back quote
+```golang
+str := `line 1
+line 2
+line 3`
+```
 
 ## Pair
 ### Create
@@ -46,7 +56,7 @@ list = [
 ```
 is also valid.
   
-### Funtions
+### Methods
 #### .isEmpty
 Function call | Output 
 --- | --- 
@@ -72,7 +82,7 @@ Function call | Output
 `[1, 2, 3].len` | 3  
 `[].len` | 0  
 
-## Array (Beta)
+## Array
 ### Create
 Create an array without initial data  
 ```swift
@@ -102,3 +112,16 @@ b[1][2][0] = 5
 ```
 a.len
 ```
+
+### Methods
+#### .len
+Function call | Output 
+--- | --- 
+`Array([1,2,3]).len` | 3  
+`Array().len` | 0  
+
+#### .index
+Function call | Output 
+--- | --- 
+`Array([1,2,3]).index(2)` | 1  
+`Array([1,2,3]).index(5)` | -1  
