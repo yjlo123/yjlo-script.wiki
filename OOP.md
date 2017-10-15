@@ -105,6 +105,23 @@ print( s.getName() + " area: " + s.getArea() )
 	Square area: 25
 */
 ```
+
+If a class extends multiple classes, only the first one is the parent, the rest are mixins.  
+There can be zero or one parent and an unlimited number of mixins.  
+For example,
+```python
+class A { ... }
+class B { ... }
+class C { ... }
+
+class D (A, B, C) {
+	...
+}
+```
+Class A is the parent of D. B and C are mixins in D.  
+The difference between parent and mixin is that a child class only extends parent's environment instead of mixins'.  
+Classes used as mixins should not extend any other classes.  
+
 ### this
 ```swift
 class C {
