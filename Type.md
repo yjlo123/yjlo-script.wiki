@@ -37,6 +37,14 @@ Nested list:
 ```swift
 [1, [2, 3], [4]]
 ```
+The last comma (trailing comma) in the list is ignored. For example,
+```swift
+list = [
+        [1,2],
+        [3,4],
+       ]
+```
+is also valid.
   
 ### Funtions
 #### .isEmpty
