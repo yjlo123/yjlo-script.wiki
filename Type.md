@@ -102,9 +102,15 @@ Array([[1,2,3], [4,5,6], [7,8,9]])	// => a 3x3 array
 ### Indexing
 ```go
 a := Array([3,8,5,-2])
+
 a[0]	// => 3
 a[2]	// => 5
 
+/* negative index */
+a[-1]	// => -2
+a[-4]	// => -3
+
+/* multidimensional indexing */
 b := Array(3,4,2)
 b[1][2][0] = 5
 ```
