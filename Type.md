@@ -1,11 +1,11 @@
 Type | $type(x) | Check 
 --- | --- | --- 
 Number | 'number' | .isNumber 
-String | 'string' | .isString 
 Boolean | 'boolean' | .isBoolean 
-List | 'list' | .isList 
-Pair | 'pair' | .isPair 
-Array | 'array' | .isArray 
+[String](https://github.com/yjlo123/yjlo-script/wiki/Type#string) | 'string' | .isString 
+[Pair](https://github.com/yjlo123/yjlo-script/wiki/Type#pair) | 'pair' | .isPair 
+[List](https://github.com/yjlo123/yjlo-script/wiki/Type#list) | 'list' | .isList 
+[Array](https://github.com/yjlo123/yjlo-script/wiki/Type#array) | 'array' | .isArray 
 
 ## String
 Strings are values enclosed by single quotes or double quotes.
