@@ -9,8 +9,8 @@
 - [Control Flow](https://github.com/yjlo123/yjlo-script/wiki/Control-Flow)
 - [Loop](https://github.com/yjlo123/yjlo-script/wiki/Loop)
 - [OOP](https://github.com/yjlo123/yjlo-script/wiki/OOP)
-- [Build-in Functions](https://github.com/yjlo123/yjlo-script/wiki/Build-in-Functions)
 - [Decorator](https://github.com/yjlo123/yjlo-script/wiki/Decorator)
+- [Build-in Functions](https://github.com/yjlo123/yjlo-script/wiki/Build-in-Functions)
 
 **Libraries**
 - Utility
