@@ -111,8 +111,11 @@ print(myA.a)	// OUTPUT: 3
 ```
 To learn more advanced topics about function member reference, please read the OOP section.
 ### Special attribute
-#### `_name_`
-#### `_args_`
+#### `$name`
+Get the function name
+#### `$args`
+Get input arguments as a list
 
 ### Special Methods
-#### `_apply_`
+#### `$apply`
+Call a function with arguments provided as an array
