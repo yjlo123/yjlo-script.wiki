@@ -110,3 +110,9 @@ myA.a = 3
 print(myA.a)	// OUTPUT: 3
 ```
 To learn more advanced topics about function member reference, please read the OOP section.
+### Special attribute
+#### `_name_`
+#### `_args_`
+
+### Special Methods
+#### `_apply_`
