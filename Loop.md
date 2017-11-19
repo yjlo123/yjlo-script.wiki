@@ -106,7 +106,12 @@ a
 b
 c
 ```
-
+Similarly, you can also loop through an Array:
+```swift
+for e in Array(['a', 'b', 'c']) {
+	print(e)
+}
+```
 ### Break
 The break statement "jumps out" of a loop.
 ```swift
