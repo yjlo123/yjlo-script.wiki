@@ -88,6 +88,23 @@ Function call | Output
 `[1, 2, 3].len` | 3  
 `[].len` | 0  
 
+#### .reversed
+Function call | Output 
+--- | --- 
+`[1, 2, 3].reversed` | [3, 2, 1]  
+
+#### .has(element)
+Function call | Output 
+--- | --- 
+`[1, 2, 3].has(3)` | true  
+`[1, 2, 3].has(4)` | false  
+
+#### .index(element)
+Function call | Output 
+--- | --- 
+`[1, 2, 3].index(3)` | 2  
+`[1, 2, 3].index(4)` | -1  
+
 ## Array
 ### Create
 Create an array without initial data  
@@ -128,7 +145,7 @@ Function call | Output
 `Array([1,2,3]).len` | 3  
 `Array().len` | 0  
 
-#### .index
+#### .index(element)
 Function call | Output 
 --- | --- 
 `Array([1,2,3]).index(2)` | 1  
