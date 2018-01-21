@@ -23,6 +23,8 @@ line 3`
 [TODO]  
 #### .len
 #### .toCharList
+#### .charCode
+#### .substring(from, to)
 
 ### Indexing
 [TODO]  
